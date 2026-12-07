@@ -1,10 +1,14 @@
-// Always start the website at the top when loaded or refreshed
-if ("scrollRestoration" in history) {
-    history.scrollRestoration = "manual";
-}
-
+// Return to top on a plain page refresh, but preserve section links
 window.addEventListener("pageshow", () => {
-    window.scrollTo(0, 0);
+    const navigation = performance.getEntriesByType("navigation")[0];
+
+    if (
+        navigation &&
+        navigation.type === "reload" &&
+        !window.location.hash
+    ) {
+        window.scrollTo(0, 0);
+    }
 });
 
 (() => {
