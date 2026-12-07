@@ -1,3 +1,12 @@
+// Always start the website at the top when loaded or refreshed
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+window.addEventListener("pageshow", () => {
+    window.scrollTo(0, 0);
+});
+
 (() => {
   const data = window.PORTFOLIO || {};
   const cfg = window.SUPABASE_CONFIG || {};
