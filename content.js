@@ -106,6 +106,20 @@ reels: [
     type: "video",
     url: "assets/short-form-reels/Core%20I5%20Vs%20Core%20I7.mp4",
     label: "TECH CONTENT"
+  },
+   {
+    title: "Mobile App Launch Ad",
+    description: "Saas Explainer Ad.",
+    type: "video",
+    url: "assets/short-form-reels/Tradiu%20Price%20Confusions.mp4",
+    label: "SaaS Motion Design"
+  },
+  {
+    title: "Business Walking Reel",
+    description: "Laptop business promotional video.",
+    type: "video",
+    url: "assets/short-form-reels/Laptop%20Business%20Supply.mp4",
+    label: "KINETIC TYPOGRAPHY"
   }
 ],
   
